@@ -218,6 +218,13 @@ def build_exe(labels, pocket_end):
     for off in (0x8CA4, 0x8A8D):
         assert img[off] == 0x7C, hex(off)
         img[off] = 0x72
+    # перенос укороченных строк: ссылки в ядре на старые офсеты -> новые (reloc_strings)
+    import reloc_strings
+    for r in reloc_strings.RELOC:
+        ov, nv = struct.pack('<H', reloc_strings.old_v(r)), struct.pack('<H', reloc_strings.new_v(r))
+        for pos in r['kernel_refs']:
+            assert bytes(img[pos:pos+2]) == ov, (r['id'], hex(pos))
+            img[pos:pos+2] = nv
     # конец загрузки DGROUP (0xB07C): НЕ трогаем — оригинал 0x2B27 покрывает ds до 0xCC10 > карман.
     # стек лоадера (0xB024): 0x2B27 -> 0x2E66 — как во всех рабочих сборках.
     assert struct.unpack_from('<H', img, 0xB024)[0] == 0x2B27
@@ -279,10 +286,25 @@ def build_exe(labels, pocket_end):
     open(os.path.join(GAME, 'CENTURIO.EXE'), 'wb').write(bytes(hdr) + bytes(link))
     print('CENTURIO.EXE: %d байт' % size)
 
+def apply_relocs():
+    # перенос строк (reloc_strings): обнулить старые слоты, ссылки OVL0 (код+данные) -> новые V
+    import reloc_strings
+    path = os.path.join(GAME, 'OVL0.OVL')
+    buf = bytearray(open(path, 'rb').read())
+    for r in reloc_strings.RELOC:
+        buf[r['old_key']:r['old_key'] + r['old_zero']] = b'\x00' * r['old_zero']
+        ov, nv = struct.pack('<H', reloc_strings.old_v(r)), struct.pack('<H', reloc_strings.new_v(r))
+        for pos in r['ovl0_refs']:
+            assert bytes(buf[pos:pos+2]) == ov, (r['id'], hex(pos))
+            buf[pos:pos+2] = nv
+    open(path, 'wb').write(bytes(buf))
+    print('reloc: %d строк перенесено, ссылки переписаны' % len(reloc_strings.RELOC))
+
 if __name__ == '__main__':
     import shutil
     shutil.copy(os.path.join(ORIG, 'OVL0.OVL'), os.path.join(GAME, 'OVL0.OVL'))
     import textool
     textool.cmd_build()   # тексты из texts.txt -> игровые файлы (от orig)
+    apply_relocs()        # старые слоты в ноль, ссылки OVL0 на новые офсеты
     labels, pocket_end = build_ov()   # карман кириллицы в OVL0
     build_exe(labels, pocket_end)     # ядро + far-call патчи

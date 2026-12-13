@@ -475,9 +475,9 @@ Enter купить    ESC отмена
 ; 
 ; Talents: 
 \nТаланты:
-[0130] src=OVL0.OVL key=0xCAA4 max=16
+[0130] src=OVL0.OVL key=0x14FC5 max=19
 ; Scipio Africanus
-Сципион Афр.
+Сципион Африканский
 [0131] src=OVL0.OVL key=0xCAB5 max=11
 ; Mark Antony
 М. Антоний
@@ -754,9 +754,9 @@ Enter купить    ESC отмена
 ;  is assigned
 ; to command 
  назначен\nкомандовать
-[0218] src=OVL0.OVL key=0xF0C6 max=8
+[0218] src=OVL0.OVL key=0x14FBA max=10
 ; End Turn
-Кон.хода
+Конец хода
 [0219] src=OVL0.OVL key=0xF0D0 max=13
 ; An army from 
 Армия из 
@@ -1182,9 +1182,9 @@ O"O%O'O*O.O3O6O7O9O<O@OCOEOHOLOQO
 [0357] src=OVL0.OVL key=0x104DD max=14
 ; Pontus Euxinus
 Чёрное море
-[0358] src=OVL0.OVL key=0x10614 max=12
+[0358] src=OVL0.OVL key=0x14F86 max=16
 ; Mare Nostrum
-Сред. море
+Средиземное море
 [0359] src=OVL0.OVL key=0x109CC max=10
 ; Rebellious
 Мятежный
@@ -1286,9 +1286,9 @@ XVaVfVmVvVВы уверены?
 ; 
 ; Courage: 
 \nДоблесть:
-[0390] src=OVL0.OVL key=0x10C7A max=6
+[0390] src=OVL0.OVL key=0x14F97 max=7
 ;  level
- уров.
+ уровня
 [0391] src=OVL0.OVL key=0x10C81 max=8 tech=1
 ; rome.cbm
 rome.cbm
@@ -1684,7 +1684,7 @@ cent
 [0517] src=OVL0.OVL key=0x11914 max=54
 ; to a Vestal Virgin and nursed by a friendly she-wolf.
 ; 
-Ромул и Рем, их выкормила добрая волчица.\n
+Ромул и Ремус, их выкормила добрая волчица.\n
 [0518] src=OVL0.OVL key=0x1194B max=63
 ;     Upon reaching manhood, the twins founded Rome on the banks
 ; 
@@ -2369,9 +2369,9 @@ circus.cbm
 [0723] src=OVL0.OVL key=0x1411C max=9
 ;  alliance
  союзов
-[0724] src=OVL0.OVL key=0x1412B max=4
+[0724] src=OVL0.OVL key=0x14F9F max=8
 ; won 
-поб.
+победили
 [0725] src=OVL0.OVL key=0x14130 max=18
 ;  battles and lost 
  битв и проиграли 
@@ -2389,16 +2389,16 @@ circus.cbm
 [0729] src=OVL0.OVL key=0x14194 max=4
 ; You 
 Вы 
-[0730] src=OVL0.OVL key=0x14199 max=4
+[0730] src=OVL0.OVL key=0x14FA8 max=8
 ; won 
-поб.
+победили
 [0731] src=OVL0.OVL key=0x1419E max=19
 ;  fleet battles
 ; and 
  морских боях\nи
-[0732] src=OVL0.OVL key=0x141B2 max=5
+[0732] src=OVL0.OVL key=0x14FB1 max=8
 ; lost 
-пор.
+проиграли
 [0733] src=OVL0.OVL key=0x141B8 max=16
 ; one fleet battle
 один морской бой
