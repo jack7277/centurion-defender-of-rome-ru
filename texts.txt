@@ -756,6 +756,7 @@ Enter купить    ESC отмена
 ; to command 
  назначен\nкомандовать
 # перенос в 0x14FBB (референсы и старый слот — analysis/reloc_strings.py)
+# непокрытые фрагменты " BC"/" AD" @0xF0BE/0xF0C2 рядом: 3 байта, на месте не переводятся
 [0218] src=OVL0.OVL key=0x14FBB max=10
 ; End Turn
 Конец хода
@@ -1546,21 +1547,27 @@ newgame.lzw
 [0471] src=OVL0.OVL key=0x112A1 max=9 tech=1
 ; scout.lzw
 scout.lzw
+# фрагмент склейки карточки провинции — см. analysis/reports/q4_q5.md
 [0472] src=OVL0.OVL key=0x112AB max=14
 ; The wealth of 
 Богатство 
+# фрагмент склейки: RU пуст (EN " is ") — в игре лишний пробел
 [0473] src=OVL0.OVL key=0x112BA max=4
 ;  is 
  
+# фрагмент склейки карточки провинции — см. analysis/reports/q4_q5.md
 [0474] src=OVL0.OVL key=0x112BF max=14
 ; , the army is 
 , армия 
+# фрагмент склейки: "своим трусостью" — грамматика (надо "своей")
 [0475] src=OVL0.OVL key=0x112CE max=38
 ;  and the soldiers are known for their 
  и солдаты известны своим 
+# фрагмент склейки карточки провинции — см. analysis/reports/q4_q5.md
 [0476] src=OVL0.OVL key=0x112F5 max=16
 ; , the leader of 
 , вождь 
+# фрагмент склейки карточки провинции — см. analysis/reports/q4_q5.md
 [0477] src=OVL0.OVL key=0x11306 max=20
 ; , offers a greeting:
 , приветствует вас:
@@ -3235,6 +3242,7 @@ EGA не вкл.
 [0996] src=ENEGO/TEXTL.LZW key=14 max=*
 ; YOU MAKE US LAUGH, ROMAN.
 ВЫ НАС СМЕШИШЬ, РИМЛЯНИН.
+# опечатка перевода: незванный -> незваный
 [0997] src=ENEGO/TEXTM.LZW key=0 max=*
 ; Be gone, intruder! Leave or know our wrath!~Are you here to die among strangers, or will you heed my warning and go?~Flee, unwelcome one, or die where you stand!
 Уходите, захватчик! Уйдите или узнай наш гнев!~Вы здесь для того, чтобы умереть среди незнакомцев, или вы прислушаетесь к моему предупрждению и уйдете?~Спасайтесь, незванный гость, или умрите там, где стоишь!
@@ -3268,6 +3276,7 @@ EGA не вкл.
 [1007] src=ENEGO/TEXTM.LZW key=10 max=*
 ; Are we dogs who need Roman protection? See instead how we bite!
 Разве мы похожи на собак, которым нужна защита римлян? Посмотрите как мы кусаемся!
+# смешение обращений в диалоге: вы-формы + императив "Склонись" — правка перевода
 [1008] src=ENEGO/TEXTM.LZW key=11 max=*
 ; Enough talk, the fray is begun.  Men of Dalmatia can do no other.~Idle promises.  Take them and be gone!~I wait for a reply, yet the dog is silent.  Bow down, Roman!
 Хватит разговоров, схватка началась.  Люди Далмации не могут иначе.~Пустые обещания.  Забирайте их и уходите!~Я жду ответа, собака пока еще молчит.  Склонись, римлянин!
