@@ -475,7 +475,7 @@ Enter купить    ESC отмена
 ; 
 ; Talents: 
 \nТаланты:
-[0130] src=OVL0.OVL key=0x14FC5 max=19
+[0130] src=OVL0.OVL key=0x14FC6 max=19
 ; Scipio Africanus
 Сципион Африканский
 [0131] src=OVL0.OVL key=0xCAB5 max=11
@@ -754,7 +754,7 @@ Enter купить    ESC отмена
 ;  is assigned
 ; to command 
  назначен\nкомандовать
-[0218] src=OVL0.OVL key=0x14FBA max=10
+[0218] src=OVL0.OVL key=0x14FBB max=10
 ; End Turn
 Конец хода
 [0219] src=OVL0.OVL key=0xF0D0 max=13

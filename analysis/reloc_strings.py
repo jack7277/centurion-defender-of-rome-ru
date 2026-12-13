@@ -14,9 +14,9 @@ RELOC = [
          ovl0_refs=[0x81A1], kernel_refs=[]),
     dict(id='0732', old_key=0x141B2, new_key=0x14FB1, old_zero=6,
          ovl0_refs=[0x81D9], kernel_refs=[]),
-    dict(id='0218', old_key=0xF0C6,  new_key=0x14FBA, old_zero=9,
+    dict(id='0218', old_key=0xF0C6,  new_key=0x14FBB, old_zero=9,
          ovl0_refs=[], kernel_refs=[0x4AE4]),
-    dict(id='0130', old_key=0xCAA4,  new_key=0x14FC5, old_zero=13,
+    dict(id='0130', old_key=0xCAA4,  new_key=0x14FC6, old_zero=13,
          ovl0_refs=[0xCE1C], kernel_refs=[]),
 ]
 
