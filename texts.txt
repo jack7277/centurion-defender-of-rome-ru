@@ -475,6 +475,7 @@ Enter купить    ESC отмена
 ; 
 ; Talents: 
 \nТаланты:
+# перенос в 0x14FC6 (референсы и старый слот — analysis/reloc_strings.py)
 [0130] src=OVL0.OVL key=0x14FC6 max=19
 ; Scipio Africanus
 Сципион Африканский
@@ -754,6 +755,7 @@ Enter купить    ESC отмена
 ;  is assigned
 ; to command 
  назначен\nкомандовать
+# перенос в 0x14FBB (референсы и старый слот — analysis/reloc_strings.py)
 [0218] src=OVL0.OVL key=0x14FBB max=10
 ; End Turn
 Конец хода
@@ -1182,6 +1184,7 @@ O"O%O'O*O.O3O6O7O9O<O@OCOEOHOLOQO
 [0357] src=OVL0.OVL key=0x104DD max=14
 ; Pontus Euxinus
 Чёрное море
+# перенос в 0x14F86 (референсы и старый слот — analysis/reloc_strings.py)
 [0358] src=OVL0.OVL key=0x14F86 max=16
 ; Mare Nostrum
 Средиземное море
@@ -1286,6 +1289,7 @@ XVaVfVmVvVВы уверены?
 ; 
 ; Courage: 
 \nДоблесть:
+# перенос в 0x14F97 (референсы и старый слот — analysis/reloc_strings.py)
 [0390] src=OVL0.OVL key=0x14F97 max=7
 ;  level
  уровня
@@ -2369,6 +2373,7 @@ circus.cbm
 [0723] src=OVL0.OVL key=0x1411C max=9
 ;  alliance
  союзов
+# перенос в 0x14F9F (референсы и старый слот — analysis/reloc_strings.py)
 [0724] src=OVL0.OVL key=0x14F9F max=8
 ; won 
 победили
@@ -2389,6 +2394,7 @@ circus.cbm
 [0729] src=OVL0.OVL key=0x14194 max=4
 ; You 
 Вы 
+# перенос в 0x14FA8 (референсы и старый слот — analysis/reloc_strings.py)
 [0730] src=OVL0.OVL key=0x14FA8 max=8
 ; won 
 победили
@@ -2396,6 +2402,7 @@ circus.cbm
 ;  fleet battles
 ; and 
  морских боях\nи
+# перенос в 0x14FB1 (референсы и старый слот — analysis/reloc_strings.py)
 [0732] src=OVL0.OVL key=0x14FB1 max=9
 ; lost 
 проиграли
