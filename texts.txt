@@ -2396,7 +2396,7 @@ circus.cbm
 ;  fleet battles
 ; and 
  морских боях\nи
-[0732] src=OVL0.OVL key=0x14FB1 max=8
+[0732] src=OVL0.OVL key=0x14FB1 max=9
 ; lost 
 проиграли
 [0733] src=OVL0.OVL key=0x141B8 max=16
